@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="Download add-on">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2fd0"/><stop offset=".6" stop-color="#5b4ff0"/><stop offset="1" stop-color="#ff6f91"/></linearGradient>
+<pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="1"/></pattern>
+<clipPath id="bx"><rect x="2" y="2" width="296" height="60" rx="14"/></clipPath></defs>
+<rect x="2" y="4" width="296" height="60" rx="14" fill="#1c1660" opacity=".55"/>
+<rect x="2" y="2" width="296" height="58" rx="14" fill="url(#bg)"/>
+<rect x="2" y="2" width="296" height="58" fill="url(#grid)" clip-path="url(#bx)"/>
+<rect x="2" y="2" width="296" height="24" fill="#fff" fill-opacity=".1" clip-path="url(#bx)"/>
+<g transform="translate(22 13)"><rect width="15" height="15" rx="3" fill="#fff"/><rect x="18" width="15" height="15" rx="3" fill="#ffc2d3"/><rect y="18" width="15" height="15" rx="3" fill="#c9c3ff"/><rect x="18" y="18" width="15" height="15" rx="3" fill="#fff" fill-opacity=".55"/>
+<path d="M16.5 8v14m-5-5l5 5 5-5" stroke="#2b2299" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="170" y="38" text-anchor="middle" font-family="Inter,Segoe UI,Verdana,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#fff">Download add-on</text></svg>
